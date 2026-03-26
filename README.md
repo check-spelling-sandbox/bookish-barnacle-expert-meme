@@ -2,4 +2,4 @@
 
 The quıck brown fox jumps over the lazy dog.
 
-This is a сypher.
+This is a cypher.
